@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>js event</title>
+    <link rel="stylesheet" type="text/css" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>javascript event examples</h1>
+      <h3>html event handlers</h3>
+
+      <!--//why doesn't inline binding work for prevent default-->
+
+      <button type="button" onclick="changebackground()">
+        change background on click
+      </button>
+      <button
+        type="button"
+        onmouseover="changebackground()"
+        onmouseout="removebackground()"
+      >
+        Toggle background
+      </button>
+      <!--what happens if i appply the onclick property on the <p>tag?-->
+      <h3>traditional dom event handlers</h3>
+      <p>change the background of the body</p>
+      <p>
+        <button type="button" class="dom-change-bg" id="change-bg1">
+          change background
+        </button>
+      </p>
+      <p id="removebgh3">paragraph to remove bg</p>
+      <!--what do you do if you want to attach the changebackground function with the <p> tag-->
+      <h3>event listener</h3>
+
+      <p>
+        <button type="button" class="eventlistener" id="change-bg-listener">
+          change background(event listener)
+        </button>
+      </p>
+      <h3>night mode</h3>
+      <p>
+        <button type="button" id="nightmode">
+          change the site to night mode
+        </button>
+      </p>
+
+      <div class="form-demo">
+        <h2>form validation</h2>
+        <h4>registration form</h4>
+        <div class="form-wrapper">
+          <div id="errorsdisplay"></div>
+          <form id="registration-form" action="#" method="post">
+            <p>first name</p>
+            <input type="text" name="firstname" placeholder="*First-name" />
+            <p>last name</p>
+            <input type="text" name="last-name" placeholder="lastname" />
+            <p>password</p>
+            <input type="password" name="password" placeholder="*password" />
+            <p>
+              <button id="submitbutton" type="submit">submit</button>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript" src="/js/script.js"></script>
+  </body>
+</html>
